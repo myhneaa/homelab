@@ -67,7 +67,7 @@ Work in progress homelab setup. Self-hosting and experimenting.
     <tr>
         <td><img width="32" src="https://www.proxmox.com/images/proxmox/Proxmox_logo_standard_hex_400px.png#joomlaImage://local-images/proxmox/Proxmox_logo_standard_hex_400px.png?width=400&height=60"></td>
         <td><a href="https://adguard.com/en/adguard-home/overview.html">Proxmox Virtual Environment</a></td>
-        <td>Virtualisation Server Management</td>
+        <td>Virtualization Server Management</td>
     </tr>
 </table>
 
