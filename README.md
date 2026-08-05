@@ -3,6 +3,9 @@ Work in progress homelab setup. Self-hosting and experimenting.
 
 ### Hardware
 
+![](https://github.com/myhneaa/homelab/blob/main/Photos/front.jpeg)
+![](https://github.com/myhneaa/homelab/blob/main/Photos/rear.jpeg)
+
 - Esprimo Q556/2 Mini-PC (Docker, AdGuard Home, Nextcloud, Tailscale, CasaOS):
     - CPU: Intel Core i5 7500T
     - Memory: 16GB 2400MHz CL19
