@@ -8,8 +8,8 @@ Work in progress homelab setup. Self-hosting and experimenting.
 ### Hardware
 
 <p align="center">
-    <img src="Photos/front.jpeg" width="800" />
-    <img src="Photos/rear.jpeg" width="800" />
+    <img src="Photos/front.jpeg" width="600" />
+    <img src="Photos/rear.jpeg" width="600" />
 </p>
 
 - Esprimo Q556/2 Mini-PC:
