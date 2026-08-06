@@ -2,7 +2,7 @@
 Work in progress homelab setup. Self-hosting and experimenting.
 
 ### Network Diagram
-![Diagram](https://github.com/myhneaa/homelab/blob/main/Photos/network.drawio.png)
+![Diagram](Photos/network.drawio.png)
 
 
 ### Hardware
