@@ -1,6 +1,10 @@
 # myhnea's Homelab
 Work in progress homelab setup. Self-hosting and experimenting.
 
+### Network Diagram
+![Diagram](https://github.com/myhneaa/homelab/blob/main/Photos/network.drawio.png)
+
+
 ### Hardware
 
 ![Front](https://github.com/myhneaa/homelab/blob/main/Photos/front.jpeg)
@@ -19,6 +23,8 @@ Work in progress homelab setup. Self-hosting and experimenting.
     - **GPU**: NVIDIA GeForce GTX 1060 3GB
 
     *Only powered on when VMs needed*
+
+- Switch (Unmanaged): TP-Link LS1005G
 
 
 ### Services & Software
