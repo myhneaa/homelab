@@ -7,8 +7,8 @@ Work in progress homelab setup. Self-hosting and experimenting.
 
 ### Hardware
 
-<img src="https://github.com/myhneaa/homelab/blob/main/Photos/front.jpeg" width="1125" height="1500">
-<img src="https://github.com/myhneaa/homelab/blob/main/Photos/rear.jpeg" width="1125" height="1500">
+<img src="https://github.com/myhneaa/homelab/blob/main/Photos/front.jpeg" width="1125" height="1500"/>
+<img src="https://github.com/myhneaa/homelab/blob/main/Photos/rear.jpeg" width="1125" height="1500"/>
 
 - Esprimo Q556/2 Mini-PC:
     - **CPU**: Intel Core i5 7500T
