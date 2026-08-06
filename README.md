@@ -86,4 +86,6 @@ References used:
 - https://github.com/AdguardTeam/AdGuardHome/wiki/Docker
 - https://www.youtube.com/watch?v=lFzWDJcRsqo
 - https://github.com/khuedoan/homelab
+- https://app.diagrams.net/
+- https://creately.com/guides/how-to-draw-a-network-diagram/
 
