@@ -38,7 +38,7 @@ Work in progress homelab setup. Self-hosting and experimenting.
 ### Services & Software
 
 #### Esprimo Server:
-<table>
+<table align="center">
     <tr>
         <th>Logo</th>
         <th>Name</th>
