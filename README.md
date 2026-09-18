@@ -16,20 +16,27 @@ Work in progress homelab setup. Self-hosting and experimenting.
     - **CPU**: Intel Core i5 7500T
     - **Memory**: 16GB 2400MHz CL19
     - **Storage**: 512GB NVMe
+        
+        *Runs 24/7 on the network as a PVE node*
 
-    *Runs 24/7 on the network*
-- PC:
+- Test Bench PC:
     - **CPU**: AMD Ryzen 5 1600X w/ AMD Wraith Stealth cooler
-    - **Memory**: 16GB 2400MHz CL16
-    - **Storage**: 120GB SATA3 SSD
+    - **Memory**: Corsair Vengeance LPX 16GB 2400MHz CL16
+    - **Motherboard**: Gigabyte A320-DS3 
+    - **Storage**: Intenso 120GB SATA3 SSD
     - **GPU**: NVIDIA GeForce GTX 1060 3GB
+    - **PSU**: Deepcool PK550D 550W 80+ Bronze
+        
+        *Powered on only when testing* 
 
-    *Only powered on when VMs needed*
-
-- Switch (Unmanaged): TP-Link LS1005G
+ - Network Infrastructure:
+    - **ISP Fiber Home Gateway**
+    - **Wi-Fi 6 Access Point (Bridge Mode)**
+    - **Unmanaged Switch**: TP-Link LS1005G 
 
 
 ### Services & Software
+
 #### Esprimo Server:
 <table>
     <tr>
@@ -43,41 +50,35 @@ Work in progress homelab setup. Self-hosting and experimenting.
         <td>Network-wide Ad Blocking</td>
     </tr>
     <tr>
-        <td><img width="32" src="https://casaos.zimaspace.com/images/casa_9c491a0f.svg"></td>
-        <td><a href="https://casaos.zimaspace.com/">CasaOS</a></td>
-        <td>Simple & Intuitive system-wide GUI for managing services</td>
+        <td><img width="32" src="https://immich.app/_app/immutable/assets/immich-logo-inline-dark.C4PioLn8.svg"></td>
+        <td><a href="https://immich.app">Immich</a></td>
+        <td>Self-hosted photo and video backup solution</td>
     </tr>
     <tr>
-        <td><img width="32" src="https://www.docker.com/wp-content/uploads/2022/03/Moby-logo.png"></td>
-        <td><a href="https://www.docker.com">Docker</a></td>
-        <td>Running all services in separate containers</td>
-    </tr>
-    <tr>
-        <td><img width="32" src="https://nextcloud.com/c/uploads/2022/11/logo_nextcloud_white.svg"></td>
-        <td><a href="https://nextcloud.com/">Nextcloud</a></td>
-        <td>Self-Hosted Cloud Solution</td>
-    </tr>
-    <tr>
-        <td><img width="32" src="https://avatars.githubusercontent.com/u/48932923?s=200&v=4"></td>
-        <td><a href="https://tailscale.com">Tailscale</a></td>
-        <td>VPN Tunnel, avoids Port-Forwarding</td>
-    </tr>
-</table>
-
-
-#### Ryzen PC:
-<table>
-    <tr>
-        <th>Logo</th>
-        <th>Name</th>
-        <th>Description</th>
+        <td><img width="32" src="https://jellyfin.org/images/logo.svg"></td>
+        <td><a href="https://jellyfin.org">Jellyfin</a></td>
+        <td>Media streaming service</td>
     </tr>
     <tr>
         <td><img width="32" src="https://www.proxmox.com/images/proxmox/Proxmox_logo_standard_hex_400px.png#joomlaImage://local-images/proxmox/Proxmox_logo_standard_hex_400px.png?width=400&height=60"></td>
         <td><a href="https://www.proxmox.com/en/products/proxmox-virtual-environment/overview">Proxmox Virtual Environment</a></td>
         <td>Virtualization Server Management</td>
     </tr>
-</table>
+    <tr>
+        <td><img width="32" src="https://upload.wikimedia.org/wikipedia/commons/6/66/New_qBittorrent_Logo.svg"></td>
+        <td><a href="https://www.qbittorrent.org">qBittorrent</a></td>
+        <td>Open-source Bittorrent client</td>
+    </tr>
+    <tr>
+        <td><img width="32" src="https://avatars.githubusercontent.com/u/48932923?s=200&v=4"></td>
+        <td><a href="https://tailscale.com">Tailscale</a></td>
+        <td>VPN Tunnel, avoids Port-Forwarding</td>
+    </tr>
+</table> 
+
+
+#### Ryzen PC:
+- Currently used as a bare-metal test bench for trying out various OSes, such as Linux distros and Windows variants (might hackintosh in the future). 
 
 
 
@@ -90,4 +91,5 @@ References used:
 - https://github.com/khuedoan/homelab
 - https://app.diagrams.net/
 - https://creately.com/guides/how-to-draw-a-network-diagram/
+- https://community-scripts.org/ 
 
